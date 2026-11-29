@@ -1,6 +1,6 @@
 {
   "$schema": "https://unifia.local/schemas/voice-model-registry-1.json",
-  "_comment": "Recorded 2026-09-26. SHAs computed from .build-temp/ artifacts present at HEAD 792d2a8564. Re-record on every refresh. See docs/adr/ADR-066-voice-model-artifact-registry.md.",
+  "_comment": "Recorded 2026-09-26. SHAs computed from .build-temp/ artifacts present at HEAD 792d2a8564. Re-record on every refresh. See docs/adr/ADR-066-voice-model-artifact-registry.md. Commercial-use and redistribution policy: licensing.json (documentation only; not runtime enforcement).",
   "models": [
     {
       "provider": "snakers4",
@@ -129,7 +129,7 @@
           "mimi_decoder_int8.onnx": "6c9beca60625263fc0ed65ddeb7cdf96c76c2d8600d24bc3530617350c5f430b",
           "voices/voice.wav": "762d00253db3a44bb959787b7b1e03541d51e1575cc339663664d9f6248d9039"
         },
-        "notes": "Exported 2026-10-27 from the voice-cloning checkpoint with the tokenizer of the same revision; 1.1.0 replaces the CML-TTS 2154 audiobook prompt, which slowed speech and added up to 2 s of lead silence. Release asset digest read back through the GitHub Releases API. See #937."
+        "notes": "Exported 2026-10-27 from the voice-cloning checkpoint with the tokenizer of the same revision; 1.1.0 replaces the CML-TTS 2154 audiobook prompt, which slowed speech and added up to 2 s of lead silence. Release asset digest read back through the GitHub Releases API. See #937. CC BY 4.0 applies to Kyutai weights; separate Estelle voice asset provenance and archive notices require verification before release approval; see licensing.json."
       }
     }
   ],

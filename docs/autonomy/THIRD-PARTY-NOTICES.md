@@ -11,7 +11,7 @@ Ce fichier liste les **notifications obligatoires** que Unifia doit conserver et
 | Composant | Copyright | Licence | Localisation actuelle | Notification |
 |---|---|---|---|---|
 | OpenCode (upstream) | Copyright (c) 2025 opencode | MIT | `LICENSE` racine | « This software includes code derived from opencode (https://github.com/anomalyco/opencode), MIT License. » |
-| OpenCode fork Rwanbt | Copyright (c) 2025-2026 Rwanbt contributors | MIT | `LICENSE` racine (mise à jour nécessaire) | « This software is a fork of Rwanbt/unifia, MIT License. » |
+| OpenCode fork Rwanbt | Copyright (c) 2025-2026 Rwanbt contributors | MIT | `LICENSE` racine | « This software is a fork of Rwanbt/unifia, MIT License. » |
 
 ## 2. Dépendances NPM notables (échantillon)
 
@@ -102,4 +102,12 @@ Et un script `scripts/generate-notices.ts` combinera les deux dans un fichier `T
 
 ## 10. Conclusion
 
-Le fork Rwanbt/unifia est **propre du point de vue des licences** : tout est MIT ou compatible MIT, aucun copyleft fort détecté. Les notifications tierces seront industrialisées en Phase 1, mais cette ébauche suffit pour démarrer la Phase 0 (rebrand).
+Cet inventaire est partiel : il ne constitue pas une attestation de conformité des binaires ou modèles distribués. Les notices complètes et les artefacts de release restent à vérifier.
+
+## 11. Voix et modèles IA — addendum du 2026-11-29
+
+- Code Pocket TTS (Kyutai) et PocketTTS.cpp (VolgaGerm) : MIT ; conserver les textes et notices upstream.
+- Poids Pocket TTS : CC BY 4.0 (Kyutai), attribution et indication des conversions ONNX/INT8. Le fichier Estelle du pack FR nécessite sa propre vérification de provenance et de droits.
+- Gradium `xn-ptts` : MIT OU Apache-2.0 ; candidat au portage, non activé ici. Phonon 31M EN et catalogue de voix séparé : Apache-2.0 ; famille 40M : CC BY-NC 4.0, non adoptée.
+- Les modèles VAD/STT/EOT déjà recensés conservent leurs licences propres. Voir [licensing.json](../../packages/voice-host/models/licensing.json) et [politique vocale](VOICE-MODEL-LICENSING.md).
+- Les notices de code et de poids doivent accompagner les artefacts effectivement redistribués ; une URL ne remplace pas un texte de licence exigé dans un paquet.

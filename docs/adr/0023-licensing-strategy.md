@@ -45,3 +45,7 @@ Unifia hérite de opencode (MIT). Quelle license pour Unifia et les capability p
 
 - LICENSE-AUDIT-UNIFIA.md
 - ADR-0011 (Migration)
+
+## Clarification de périmètre — 2026-11-29
+
+Le core reste MIT et conserve toutes les notices OpenCode d’origine. La licence du code n’accorde aucun droit supplémentaire sur les poids, tokenizers, voix ou autres actifs tiers. Le registre de conformité [licensing.json](../../packages/voice-host/models/licensing.json) distingue les licences, la portée commerciale et les candidats non adoptés. Les poids NC ne font pas partie du profil commercial autorisé sans permission séparée. Les vérifications de release sont décrites dans [VOICE-MODEL-LICENSING.md](../autonomy/VOICE-MODEL-LICENSING.md). Cette clarification documentaire ne tranche pas le portage TTS ni les tiers commerciaux proposés dans cet ADR.

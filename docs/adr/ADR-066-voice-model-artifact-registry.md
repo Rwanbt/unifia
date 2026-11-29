@@ -56,7 +56,7 @@ artifact before it is shipped in a production gate.
      "upstream_revision": "github.com/kyutai-labs/pocket-tts@<sha>",
      "sha256": "<hex>",
      "size_bytes": 12345678,
-     "licence": "MIT",
+     "licence": "CC-BY-4.0",
      "languages": ["en"],
      "architecture": "flow_lm_main+mimi_decoder",
      "quantization": "fp32",
@@ -114,7 +114,7 @@ artifact before it is shipped in a production gate.
    | provider | model | sha256 (placeholder) | licence |
    |---|---|---|---|
    | snakers4 | silero-vad-v6.2.2 ONNX | `<recorded before adoption>` | MIT |
-   | onnx-asr | parakeet-tdt-0.6b-v3 INT8 | `<recorded before adoption>` | MIT |
+   | nvidia | parakeet-tdt-0.6b-v3 INT8 | `<recorded before adoption>` | CC BY 4.0 (weights) |
    | kyutai | pocket-tts-v1 (per language) | `<recorded before adoption>` | MIT (code), per-artifact (weights) |
    | rhasspy | piper voices (5 ONNX) | `<recorded before adoption>` | GPL-3.0 (Piper), isolated subprocess |
 
@@ -177,3 +177,7 @@ diagnostic.
 - `.build-temp/silero-vad-v6.2.2.onnx` (2 327 524 bytes)
 - `.build-temp/{en_US,de_DE,es_ES,fr_FR,it_IT}-*.onnx` (Piper
   voices)
+
+## 2026-11-29 — Licensing clarification (documentation only)
+
+The runtime registry remains `packages/voice-host/models/registry.json`; the separate [licensing inventory](../../packages/voice-host/models/licensing.json) records commercial scope and obligations without changing the existing runtime schema. `redistributable: true` alone does not grant commercial redistribution. Candidate entries are not installable entries: verified immutable revisions, hashes, per-component notices and qualification remain required before adoption. Unknown rights block release approval. Pocket remains the active primary backend; the current contract removed Piper. The historical design and open evidence above are not proof of implementation. See [voice licensing policy](../autonomy/VOICE-MODEL-LICENSING.md).

@@ -9,18 +9,18 @@
 ### Quelles sont les obligations de la license MIT ?
 
 - ✅ Vous pouvez : utiliser, copier, modifier, fusionner, publier, distribuer, sous-licencier, vendre
-- ⚠️ Vous devez : inclure la notice de copyright et la license dans toute copie
+- ⚠️ Vous devez : conserver les notices de copyright originales (OpenCode et Unifia) et le texte MIT dans toute copie ou partie substantielle
 - ❌ Vous ne pouvez pas : utiliser le nom "Unifia" pour endosser ou promouvoir des produits dérivés sans permission
 
 ### Puis-je utiliser Unifia commercialement ?
 
-Oui, la license MIT le permet explicitement.
+Oui pour le code MIT d’Unifia. Les modèles, poids, tokenizers, voix et dépendances tiers restent soumis à leurs propres licences ; la gratuité du logiciel ne rend pas un usage commercial non commercial. Voir [politique des licences vocales](docs/autonomy/VOICE-MODEL-LICENSING.md).
 
 ### Puis-je modifier Unifia et le redistribuer ?
 
 Oui, à condition de :
-1. Inclure la license MIT originale
-2. Mentionner les modifications
+1. Conserver le texte MIT et les notices de copyright originales.
+2. Respecter les obligations des composants tiers (attribution, indication des modifications si exigée, licences et notices).
 
 ## Dépendances
 
@@ -32,7 +32,7 @@ Oui, à condition de :
 
 ### Pourquoi pas GPL ?
 
-GPL est copyleft : si vous utilisez Unifia avec une dep GPL, votre code doit être GPL. Cela ne correspond pas à notre license MIT.
+La distribution d’un ensemble dérivé ou combiné avec un composant GPL peut déclencher des obligations de copyleft. L’analyse dépend de la licence, du lien entre composants et du mode de distribution. La politique du projet évite ces dépendances sans revue spécifique.
 
 ### Pourquoi pas AGPL ?
 
@@ -86,7 +86,13 @@ Vous choisissez. Le format [skill-hub-manifest.schema.json](capability-packs/ski
 
 Oui, sous BUSL-1.1 ou Propriétaire.
 
+## Modèles vocaux
+
+Le moteur Rust Gradium `xn-ptts` (MIT OU Apache-2.0) et les poids Phonon sont distincts. Phonon 31M anglais est Apache-2.0 ; toute la famille Phonon 40M, y compris Multilingual, est CC BY-NC 4.0. Aucun de ces candidats n’est activé par ce correctif. Pocket TTS reste le moteur actuel ; ses poids sont CC BY 4.0. Le téléchargement séparé ou une case d’acceptation ne supprime pas la restriction NC. Les droits des voix doivent être examinés séparément.
+
 ## Voir aussi
+
+- [Registre de licences vocales](packages/voice-host/models/licensing.json) — inventaire documentaire, pas une autorisation d’installation
 
 - [LICENSE](LICENSE) — texte complet MIT
 - [THIRD-PARTY-NOTICES.md](docs/autonomy/THIRD-PARTY-NOTICES.md) — licenses des deps

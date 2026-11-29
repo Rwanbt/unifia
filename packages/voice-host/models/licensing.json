@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-11-29",
+  "purpose": "Compliance inventory only; not a download manifest or runtime enforcement. Rights unknown or component notices unverified block release approval.",
+  "artifact_registry": "registry.json",
+  "registered_models": [
+    {
+      "model_id": "silero-vad-v6.2.2-onnx",
+      "licence": "MIT",
+      "commercial_use": "allowed",
+      "redistribution_scope": "commercial-and-noncommercial",
+      "source": "https://github.com/snakers4/silero-vad/tree/v6.2.2",
+      "obligations": [
+        "Preserve upstream copyright and MIT license text."
+      ]
+    },
+    {
+      "model_id": "smart-turn-v3.2-cpu-onnx",
+      "licence": "BSD-2-Clause",
+      "commercial_use": "allowed",
+      "redistribution_scope": "commercial-and-noncommercial",
+      "source": "https://huggingface.co/pipecat-ai/smart-turn-v3",
+      "obligations": [
+        "Preserve copyright, license conditions and disclaimer; verify pinned artifact terms."
+      ]
+    },
+    {
+      "model_id": "parakeet-tdt-0.6b-v3-int8",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "commercial_use": "allowed",
+      "redistribution_scope": "commercial-and-noncommercial",
+      "source": "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3",
+      "obligations": [
+        "Attribute NVIDIA and document Murmure ONNX conversion and provenance; include license link and indicate changes. Verify archive notices."
+      ]
+    },
+    {
+      "model_id": "nemotron-3.5-asr-streaming-0.6b-q8-0-gguf",
+      "licence": "OpenMDW-1.1",
+      "licence_url": "https://openmdw.ai/license/1-1/",
+      "commercial_use": "allowed",
+      "redistribution_scope": "commercial-and-noncommercial",
+      "source": "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b",
+      "obligations": [
+        "Include agreement and applicable copyright and origin notices; verify pinned model and quantization provenance."
+      ]
+    },
+    {
+      "model_id": "pocket-tts-fr-24l-int8",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "commercial_use": "allowed",
+      "redistribution_scope": "commercial-and-noncommercial",
+      "source": "https://huggingface.co/kyutai/pocket-tts",
+      "obligations": [
+        "Attribute Kyutai, link license, identify ONNX/INT8 conversion; separately verify Estelle conditioning WAV provenance and rights."
+      ],
+      "component_review": "pending-voice-asset-and-archive-notices"
+    }
+  ],
+  "unregistered_candidates": [
+    {
+      "model_id": "gradium/phonon-31m-en",
+      "licence": "Apache-2.0",
+      "licence_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "commercial_use": "allowed",
+      "redistribution_scope": "commercial-and-noncommercial",
+      "source": "https://huggingface.co/gradium/phonon-31m-en",
+      "languages": [
+        "en"
+      ],
+      "status": "not-adopted"
+    },
+    {
+      "model_id": "gradium/phonon-40m-multilingual",
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "commercial_use": "not-licensed",
+      "redistribution_scope": "noncommercial-only",
+      "source": "https://huggingface.co/gradium/phonon-40m-multilingual",
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "pt"
+      ],
+      "status": "not-adopted",
+      "bundled_by_default": false,
+      "obligations": [
+        "No commercial use under public license; obtain separate written permission if needed. No automatic download or fallback. Preserve attribution and license; respect upstream access terms."
+      ]
+    },
+    {
+      "model_id": "gradium/phonon-40m-en",
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "commercial_use": "not-licensed",
+      "redistribution_scope": "noncommercial-only",
+      "source": "https://huggingface.co/gradium/phonon-40m-en",
+      "languages": [
+        "en"
+      ],
+      "status": "not-adopted",
+      "bundled_by_default": false
+    },
+    {
+      "model_id": "gradium/phonon-40m-fr",
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "commercial_use": "not-licensed",
+      "redistribution_scope": "noncommercial-only",
+      "source": "https://huggingface.co/gradium/phonon-40m-fr",
+      "languages": [
+        "fr"
+      ],
+      "status": "not-adopted",
+      "bundled_by_default": false
+    },
+    {
+      "model_id": "gradium/phonon-40m-de",
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "commercial_use": "not-licensed",
+      "redistribution_scope": "noncommercial-only",
+      "source": "https://huggingface.co/gradium/phonon-40m-de",
+      "languages": [
+        "de"
+      ],
+      "status": "not-adopted",
+      "bundled_by_default": false
+    },
+    {
+      "model_id": "gradium/phonon-40m-es",
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "commercial_use": "not-licensed",
+      "redistribution_scope": "noncommercial-only",
+      "source": "https://huggingface.co/gradium/phonon-40m-es",
+      "languages": [
+        "es"
+      ],
+      "status": "not-adopted",
+      "bundled_by_default": false
+    },
+    {
+      "model_id": "gradium/phonon-40m-pt",
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "commercial_use": "not-licensed",
+      "redistribution_scope": "noncommercial-only",
+      "source": "https://huggingface.co/gradium/phonon-40m-pt",
+      "languages": [
+        "pt"
+      ],
+      "status": "not-adopted",
+      "bundled_by_default": false
+    },
+    {
+      "model_id": "gradium/phonon-voices",
+      "licence": "Apache-2.0",
+      "licence_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "commercial_use": "allowed",
+      "redistribution_scope": "commercial-and-noncommercial",
+      "source": "https://huggingface.co/gradium/phonon-voices",
+      "status": "not-adopted",
+      "obligations": [
+        "Separate catalog; verify individual voice rights and model compatibility. Does not override checkpoint terms."
+      ]
+    }
+  ],
+  "runtime_code": [
+    {
+      "component": "PocketTTS.cpp",
+      "licence": "MIT",
+      "source": "https://github.com/VolgaGerm/PocketTTS.cpp",
+      "status": "vendored-android"
+    },
+    {
+      "component": "Pocket TTS",
+      "licence": "MIT",
+      "source": "https://github.com/kyutai-labs/pocket-tts",
+      "status": "desktop"
+    },
+    {
+      "component": "xn-ptts",
+      "licence": "MIT OR Apache-2.0",
+      "source": "https://github.com/gradium-ai/xn-ptts",
+      "status": "candidate-not-adopted"
+    }
+  ],
+  "release_verification": "pending: pinned upstream license snapshots, actual installers and release ZIP contents, voice rights, and outstanding per-language hashes"
+}

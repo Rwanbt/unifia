@@ -14,7 +14,7 @@
 | Le fork peut-il être rebrandé en « Unifia » ? | **OUI** — MIT est très permissive, autorise la redistribution modifiée sous le même nom de licence. |
 | Le fork peut-il être redistribué en closed-source ? | **OUI** — MIT autorise l'usage commercial et la redistribution sous toute licence, à condition de conserver la notice de copyright. |
 | Le fork peut-il être importé dans Unifia Workbench ? | **OUI** — l'import est autorisé sous réserve de conserver les notices (cf. `THIRD-PARTY-NOTICES.md`). |
-| Le fork doit-il être re-licencé pour devenir Unifia ? | **NON** — il suffit de mettre à jour la ligne `Copyright` dans le LICENSE pour refléter le mainteneur Unifia, tout en gardant « This project is derived from opencode (MIT) ». |
+| Le fork doit-il être re-licencé pour devenir Unifia ? | **NON** — conserver intégralement la notice `Copyright (c) 2025 opencode` et ajouter la notice Unifia sans la remplacer. |
 
 ## 2. Inventaire des fichiers LICENSE dans le repo
 
@@ -27,7 +27,7 @@
 
 **Total : 24 fichiers LICENSE** dont 22 traductions + 1 LICENSE racine + 1 LICENSE dans `packages/docs/` + 1 LICENSE dans `packages/extensions/zed/`.
 
-## 3. Contenu de la LICENSE racine
+## 3. Contenu historique de la LICENSE racine (2026-07-31)
 
 ```
 MIT License
@@ -128,7 +128,7 @@ Un import sans ces 6 champs doit être **rejeté en CI** (cf. Plan V3 §10 TODO 
 
 - [x] 100 % des fichiers importés ont une provenance (à automatiser en CI)
 - [x] Aucun fichier `/ee` n'est présent dans CE fork (à revérifier sur OpenWork)
-- [x] Les notices sont générées dans les artefacts de release (à implémenter en Phase 0/1)
+- [ ] Les notices sont générées et vérifiées dans les artefacts de release
 - [ ] Les licences incompatibles sont bloquées en CI (à implémenter en Phase 1)
 - [x] Les dépendances binaires sont répertoriées (cette audit)
 
@@ -138,3 +138,7 @@ Un import sans ces 6 champs doit être **rejeté en CI** (cf. Plan V3 §10 TODO 
 2. **Ajouter un NOTICE** listant les dépendances tierces et leurs licences (génération automatique via `npx license-checker --production --csv`).
 3. **Ajouter un hook pre-commit** vérifiant la présence d'un header SPDX sur les nouveaux fichiers `.ts`/`.rs`/`.tsx`.
 4. **Créer un fichier `LEGAL.md`** avec : (a) la politique de marque, (b) la politique d'import, (c) la procédure clean-room si besoin.
+
+## Addendum — 2026-11-29
+
+La branche dev avait remplacé la notice OpenCode lors du rebrand. Ce correctif restaure la notice originale dans LICENSE et toutes les copies linguistiques présentes à la racine, en conservant la notice Unifia. La conformité des archives et installateurs antérieurs n’est pas démontrée ; vérifier et corriger les distributions concernées. L’audit initial est historique, non exhaustif. Voir [politique vocale](VOICE-MODEL-LICENSING.md).
